@@ -1785,15 +1785,20 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.1.0",
+              "head": "0.2.0",
               "ref": "oci://ghcr.io/openeverest/charts/monitoring-victoriametrics",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-alpha.2",
+                  "digest": "sha256:cca0ee7cb3861d35196664bdbf4b8652e84f2b379addbb8e1d1c3508b6a26cc7",
+                  "version": "0.2.0"
+                },
                 {
                   "digest": "sha256:1cd5e12eacaaa08ee65898fbde913a80e0b65ac482761d7a46ce450a13a49648",
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.1.0"
+              "version": "0.2.0"
             }
           },
           "defaultChannel": "stable"
@@ -3239,9 +3244,13 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.3.0",
+              "head": "0.4.0",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-metrics",
               "releases": [
+                {
+                  "digest": "sha256:ab4bbcf1b375dcdaef126c2df897aa317cc647b078a5f93957e54dc70fc3b2df",
+                  "version": "0.4.0"
+                },
                 {
                   "digest": "sha256:6154362476f27b3b2ff1156b1deea6d89bdfcca4fdee04f6a3a54fa5cf279cca",
                   "version": "0.3.0"
@@ -3267,7 +3276,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.3.0"
+              "version": "0.4.0"
             }
           },
           "defaultChannel": "stable"
@@ -4071,7 +4080,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-28T11:40:27+03:00",
+    "generatedAt": "2026-12-28T18:39:40+03:00",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
