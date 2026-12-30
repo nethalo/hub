@@ -1518,9 +1518,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.1.2",
+              "head": "0.2.0",
               "ref": "oci://ghcr.io/openeverest/charts/monitoring-pmm",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:394370a80e7f086756fd42549bbe6e9e66b803b80cf40428896682ae1ae42870",
+                  "version": "0.2.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:8bae92e3561b21d44b3fac2faedd4e5f6c642dd3f5b2ebe325e698c5264afc1a",
@@ -1531,7 +1536,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.1.2"
+              "version": "0.2.0"
             }
           },
           "defaultChannel": "stable"
@@ -2099,9 +2104,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.9.0",
+              "head": "0.10.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-postgresql",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:6cdf668a9b67801a48932d35a7676b0cd060d7418e575a531791abba97e4b16e",
+                  "version": "0.10.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:9774405e15b758b7d43d25d42ae55f1ed44dbe1ce1897735a54941b61567e6c2",
@@ -2166,7 +2176,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.9.0"
+              "version": "0.10.0"
             }
           },
           "defaultChannel": "stable"
@@ -2226,7 +2236,7 @@
       "name": "percona-postgresql",
       "plugin": null,
       "provider": {
-        "providerName": "provider-percona-postgresql",
+        "providerName": "percona-postgresql",
         "supportedEngines": [
           "postgresql"
         ]
@@ -2243,9 +2253,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.7.3",
+              "head": "0.8.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-server-mongodb",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:31b439ee58eb79be4ab1d48a6342c12ef7af3df0d75c7d2326c55fcf64e771ec",
+                  "version": "0.8.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:7719991d100e54c2cb4874eefe6ec170b889a9a24064e68ae57a9ee48838c0c3",
@@ -2299,7 +2314,7 @@
                   "version": "0.2.0"
                 }
               ],
-              "version": "0.7.3"
+              "version": "0.8.0"
             }
           },
           "defaultChannel": "stable"
@@ -2371,9 +2386,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.4.0",
+              "head": "0.5.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-server-mysql",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:0b54e23ea374348fcc6b4451981c57673340fe1c2592e0c3ca878622dcf80121",
+                  "version": "0.5.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:5e4f7e70adbbf14446d346f3d442b78063503858063c4bb382c1f9d839fa73b1",
@@ -2396,7 +2416,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.4.0"
+              "version": "0.5.0"
             }
           },
           "defaultChannel": "stable"
@@ -2472,9 +2492,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.6.3",
+              "head": "0.7.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-xtradb-cluster",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:a71212d716297380095d078bd646d051e01c221eae3096c2650ba259b18ef64a",
+                  "version": "0.7.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:cddb53959d9c913f6dfffd764abc1f6847cdd2e8155db6134f52026cbeb593b7",
@@ -2528,7 +2553,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.6.3"
+              "version": "0.7.0"
             }
           },
           "defaultChannel": "stable"
@@ -4044,7 +4069,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-29T15:55:55Z",
+    "generatedAt": "2026-12-30T22:48:34Z",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
