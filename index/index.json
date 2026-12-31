@@ -2492,9 +2492,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.7.0",
+              "head": "0.7.1",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-xtradb-cluster",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:ca92cbf4b08db94dd6df68369cc475e30f501001c5870b86644cf9e5710f6c3a",
+                  "version": "0.7.1"
+                },
                 {
                   "contractVersion": "2.0.0-rc.1",
                   "digest": "sha256:a71212d716297380095d078bd646d051e01c221eae3096c2650ba259b18ef64a",
@@ -2553,7 +2558,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.7.0"
+              "version": "0.7.1"
             }
           },
           "defaultChannel": "stable"
@@ -4069,7 +4074,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-30T22:49:08Z",
+    "generatedAt": "2026-12-31T13:09:26+03:00",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
