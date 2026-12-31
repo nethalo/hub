@@ -7,9 +7,19 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.6.3",
+              "head": "1.0.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-altinity-clickhouse",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:6b6606e6b6a5499cf47d815dc68651987a67123e08c8e9d806858ed3545aa464",
+                  "version": "1.0.0"
+                },
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:78ead031c42ae04d12c1f4c80edd3c8f9405cbd657dcb5bced7068f25c5a6a18",
+                  "version": "0.7.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:90fbbc1f560103b481c254e36317054ecbcdf16ba4ae69edce7817e0b0db4158",
@@ -82,7 +92,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.6.3"
+              "version": "1.0.0"
             }
           },
           "defaultChannel": "stable"
@@ -94,6 +104,7 @@
         "ha": true,
         "monitoring": true,
         "pitr": false,
+        "sharding": true,
         "topologies": [
           "standalone",
           "replicated"
@@ -110,7 +121,7 @@
         "database",
         "clickhouse"
       ],
-      "description": "ClickHouse clusters powered by the Altinity Kubernetes Operator for\nClickHouse. Supports standalone and replicated topologies with a bundled\nClickHouse Keeper quorum.\n",
+      "description": "ClickHouse clusters powered by the Altinity Kubernetes Operator for\nClickHouse. Supports standalone and replicated topologies, sharding, and\nscheduled backups, with a bundled ClickHouse Keeper quorum.\n",
       "displayName": "ClickHouse",
       "health": "unknown",
       "homepage": "https://github.com/openeverest/provider-altinity-clickhouse",
@@ -136,11 +147,11 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "alpha",
+      "maturity": "stable",
       "name": "altinity-clickhouse",
       "plugin": null,
       "provider": {
-        "providerName": "provider-altinity-clickhouse",
+        "providerName": "altinity-clickhouse",
         "supportedEngines": [
           "clickhouse"
         ]
@@ -1060,9 +1071,19 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.4.1",
+              "head": "1.0.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-mariadb",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:5e9fa49a4cc701d1141f45d7003337f56ab8208be7027a09a4e7a015097b4e4c",
+                  "version": "1.0.0"
+                },
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:f5cfe25a024a86cbf116ddcc183e1fdcf55703c69ee30d994d5782401c6c3e6e",
+                  "version": "0.5.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:2dec7617990084c6deb5032fce582efea819741cc84b7d7257a3bc692e08b2d9",
@@ -1138,7 +1159,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.4.1"
+              "version": "1.0.0"
             }
           },
           "defaultChannel": "stable"
@@ -1194,7 +1215,7 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "beta",
+      "maturity": "stable",
       "name": "mariadb",
       "plugin": null,
       "provider": {
@@ -2104,9 +2125,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.10.0",
+              "head": "1.0.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-postgresql",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:960b61b63c96f6cb1768ec5b676b788992f30b1b61eb8954a19f14114965b3ab",
+                  "version": "1.0.0"
+                },
                 {
                   "contractVersion": "2.0.0-rc.1",
                   "digest": "sha256:6cdf668a9b67801a48932d35a7676b0cd060d7418e575a531791abba97e4b16e",
@@ -2176,7 +2202,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.10.0"
+              "version": "1.0.0"
             }
           },
           "defaultChannel": "stable"
@@ -2232,7 +2258,7 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "beta",
+      "maturity": "stable",
       "name": "percona-postgresql",
       "plugin": null,
       "provider": {
@@ -2253,9 +2279,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.8.0",
+              "head": "1.0.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-server-mongodb",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:cc2d23ba3786cd1ac59cfe1e37273a135bf20c95228d0f348f5a61a70366ee4f",
+                  "version": "1.0.0"
+                },
                 {
                   "contractVersion": "2.0.0-rc.1",
                   "digest": "sha256:31b439ee58eb79be4ab1d48a6342c12ef7af3df0d75c7d2326c55fcf64e771ec",
@@ -2314,7 +2345,7 @@
                   "version": "0.2.0"
                 }
               ],
-              "version": "0.8.0"
+              "version": "1.0.0"
             }
           },
           "defaultChannel": "stable"
@@ -2365,7 +2396,7 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "beta",
+      "maturity": "stable",
       "name": "percona-server-mongodb",
       "plugin": null,
       "provider": {
@@ -2492,9 +2523,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.7.1",
+              "head": "1.0.0",
               "ref": "oci://ghcr.io/openeverest/charts/provider-percona-xtradb-cluster",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:e0583500a3a3197873d28921cf12810fc70ae94cb9a90cd4d5419a80e5268ac2",
+                  "version": "1.0.0"
+                },
                 {
                   "contractVersion": "2.0.0-rc.1",
                   "digest": "sha256:ca92cbf4b08db94dd6df68369cc475e30f501001c5870b86644cf9e5710f6c3a",
@@ -2558,7 +2594,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.7.1"
+              "version": "1.0.0"
             }
           },
           "defaultChannel": "stable"
@@ -2613,7 +2649,7 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "beta",
+      "maturity": "stable",
       "name": "percona-xtradb-cluster",
       "plugin": null,
       "provider": {
@@ -3946,9 +3982,19 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.3.1",
+              "head": "1.0.1",
               "ref": "oci://ghcr.io/openeverest/charts/provider-valkey",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:e6a725adcd1d6220919d4abc61b76cb6a5b84e299d8eed9aae489882344c8506",
+                  "version": "1.0.1"
+                },
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:076cedde71ff472f49603b2a3934634cc04bb34c13521278df37c33d763775cb",
+                  "version": "1.0.0"
+                },
                 {
                   "contractVersion": "2.0.0-alpha.2",
                   "digest": "sha256:33351f22a724d7e04c77ba3abdf1438d6e8789790d7b5707328b758b9d0e08e4",
@@ -4020,7 +4066,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.3.1"
+              "version": "1.0.1"
             }
           },
           "defaultChannel": "stable"
@@ -4047,7 +4093,7 @@
         "database",
         "valkey"
       ],
-      "description": "Valkey clusters powered by the Valkey Kubernetes Operator.\nSupports replication and sharded cluster topologies. Very early stage.\n",
+      "description": "Valkey clusters powered by the Valkey Kubernetes Operator.\nSupports replication and sharded cluster topologies.\n",
       "displayName": "Valkey",
       "health": "unknown",
       "homepage": "https://github.com/openeverest/provider-valkey",
@@ -4072,7 +4118,7 @@
           "name": "OpenEverest Team"
         }
       ],
-      "maturity": "beta",
+      "maturity": "stable",
       "name": "valkey",
       "plugin": null,
       "provider": {
@@ -4091,7 +4137,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-31T15:47:07Z",
+    "generatedAt": "2026-12-31T18:47:40+03:00",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
