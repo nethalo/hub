@@ -1539,9 +1539,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.2.0",
+              "head": "0.3.0",
               "ref": "oci://ghcr.io/openeverest/charts/monitoring-pmm",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:bd3798926f2e6dbcec16c0b5de9f0153808ce186a9e27029653cf5abd97f5607",
+                  "version": "0.3.0"
+                },
                 {
                   "contractVersion": "2.0.0-rc.1",
                   "digest": "sha256:394370a80e7f086756fd42549bbe6e9e66b803b80cf40428896682ae1ae42870",
@@ -1557,7 +1562,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.2.0"
+              "version": "0.3.0"
             }
           },
           "defaultChannel": "stable"
@@ -4137,7 +4142,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-31T18:47:40+03:00",
+    "generatedAt": "2026-12-31T16:43:25Z",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
