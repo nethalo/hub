@@ -3014,9 +3014,26 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.3.1",
+              "head": "0.5.1",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-hub",
               "releases": [
+                {
+                  "contractVersion": "2.0.0",
+                  "digest": "sha256:bfc390f5c7d69b8662c2c68256d564bfc50baa4146df2b43532dfc056931417b",
+                  "version": "0.5.1"
+                },
+                {
+                  "digest": "sha256:4766fc450da14f6e9b6a65b70dd6654447c141afe4a08adce68cc429dfac5629",
+                  "version": "0.5.0"
+                },
+                {
+                  "digest": "sha256:f38864b9bd0ad0b5dd1ac6dbc763cafd86b37643572a4a502e3e77eac5f46a62",
+                  "version": "0.4.0"
+                },
+                {
+                  "digest": "sha256:5fd2566f54ce5e29871e125029867768d0f5f9d4c6d95e87155eb15c155df9e8",
+                  "version": "0.3.2"
+                },
                 {
                   "digest": "sha256:de30b30dbf1e4728d9ecfb02813caf8422e48e662ae7c48276d8b893678b229b",
                   "version": "0.3.1"
@@ -3106,7 +3123,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.3.1"
+              "version": "0.5.1"
             }
           },
           "defaultChannel": "stable"
@@ -4074,7 +4091,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2026-12-31T13:09:26+03:00",
+    "generatedAt": "2026-12-31T15:47:07Z",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
