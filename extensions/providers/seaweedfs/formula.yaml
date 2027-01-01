@@ -29,7 +29,7 @@ metadata:
       github: "openeverest"
 spec:
   provider:
-    providerName: provider-seaweedfs
+    providerName: seaweedfs
     supportedEngines:
       - seaweedfs
   capabilities:
@@ -39,7 +39,7 @@ spec:
     pitr: false
     encryption: true
     topologies: ["standalone"]
-    versions: ["4.47", "4.48"]
+    versions: ["4.47", "4.48", "4.54", "4.58"]
   artifacts:
     chart:
       defaultChannel: stable

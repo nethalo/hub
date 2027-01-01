@@ -30,7 +30,7 @@ metadata:
 
 spec:
   provider:
-    providerName: provider-cloudnative-pg
+    providerName: cloudnative-pg
     supportedEngines:
       - postgresql
 
