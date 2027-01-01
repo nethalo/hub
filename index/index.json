@@ -168,9 +168,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.2.0",
+              "head": "0.3.0",
               "ref": "oci://ghcr.io/betterdb-inc/charts/betterdb-openeverest",
               "releases": [
+                {
+                  "digest": "sha256:07ede5141fc79b56deccdd07890b9676218eb30acc9036023748dcf2ff565727",
+                  "kubeVersion": ">=1.32.0-0",
+                  "version": "0.3.0"
+                },
                 {
                   "digest": "sha256:1ee58855543659e4dcb45b4e4d8b3aad082b6389852b9d3db146e118d67e52fb",
                   "kubeVersion": ">=1.32.0-0",
@@ -187,7 +192,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.2.0"
+              "version": "0.3.0"
             }
           },
           "defaultChannel": "stable"
@@ -814,9 +819,19 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.1.2",
+              "head": "0.1.4",
               "ref": "oci://ghcr.io/kividbio/openeverest-provider-kividb-chart",
               "releases": [
+                {
+                  "digest": "sha256:c1e0bdde1effdbce0c37fae1efca97b4e736880b870fa6f0db899cfa5b231b06",
+                  "kubeVersion": ">=1.25.0-0",
+                  "version": "0.1.4"
+                },
+                {
+                  "digest": "sha256:a57f3252ed0fa34d4fb9b0ebe4cafcbd522625ce8ec3f563d300b7ef1096ac56",
+                  "kubeVersion": ">=1.25.0-0",
+                  "version": "0.1.3"
+                },
                 {
                   "digest": "sha256:2d0653698828a0b7cf8eb65c9ae9e698a81d2ff18f4415b9554260ebaee2b692",
                   "kubeVersion": ">=1.25.0-0",
@@ -833,7 +848,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.1.2"
+              "version": "0.1.4"
             }
           },
           "defaultChannel": "stable"
@@ -2988,6 +3003,100 @@
         "chart": {
           "channels": {
             "stable": {
+              "head": "0.178.0",
+              "ref": "oci://ghcr.io/dbtrail/charts/plugin-dbtrail",
+              "releases": [
+                {
+                  "digest": "sha256:222dd278a5ad008ac448800006beffb80dd6fb8d6edc8a47408af226e685d83f",
+                  "version": "0.178.0"
+                },
+                {
+                  "digest": "sha256:21df2189e6e8d747a8afd9c180ab5444468a1828c1c4c332de6b7d689a438595",
+                  "version": "0.177.0"
+                },
+                {
+                  "digest": "sha256:7946ff319d61c80ec0027c98fd3026e4a7dd224ac2177c5840c68905960adb45",
+                  "version": "0.176.0"
+                },
+                {
+                  "digest": "sha256:e0f25ec9c5c7b8f8bffe04cbf1d15e4eb6fd3e3687c7a9409b70a0bac6a5018d",
+                  "version": "0.175.0"
+                },
+                {
+                  "digest": "sha256:29bbc6cdbe5202cbec73cdac07be21eaeb202982fa37a7a72bc4150d6094c5b7",
+                  "version": "0.174.0"
+                },
+                {
+                  "digest": "sha256:10dd318c1f72ba6cb757a8b6b7f4674fd23f3549630aa1edf72fb2d449a569d6",
+                  "version": "0.173.0"
+                }
+              ],
+              "version": "0.178.0"
+            }
+          },
+          "defaultChannel": "stable"
+        }
+      },
+      "categories": [
+        "database"
+      ],
+      "description": "DBTrail is an open source replica built for reports: heavy PostgreSQL and MySQL queries come back in seconds, without touching production.\nThis plugin adds a DBTrail tab to a MySQL, MariaDB or PostgreSQL instance.\nIt shows whether reports are ready and how to connect to DBTrail's port;\nthe first full read is still a command. With DBTrail's tokens it also\nlists changes, writes the SQL that undoes them, turns DBTrail on and\ncreates DBTrail's own login. Prototype for OpenEverest 2.0.0-alpha.\n",
+      "displayName": "DBTrail",
+      "health": "unknown",
+      "homepage": "https://dbtrail.com",
+      "icon": "https://raw.githubusercontent.com/openeverest/hub/main/extensions/plugins/plugin-dbtrail/dbtrail-icon.svg",
+      "install": {
+        "helm": {
+          "releaseName": "plugin-dbtrail"
+        },
+        "prerequisites": [
+          {
+            "description": "DBTrail 0.172.0 or later, installed with its Helm chart, and its read-only monitoring token copied into the plugin's namespace as the Secret dbtrail-monitoring. The History view needs DBTrail 0.173.0 or later, and Turn on DBTrail and DBTrail's own login need 0.174.0 or later. From 0.176.0 DBTrail turns its port on when the plugin adds the installation's first database. Without DBTrail the tab only checks the database's settings.",
+            "installUrl": "https://github.com/dbtrail/dbtrail/blob/main/integrations/openeverest/README.md",
+            "name": "DBTrail"
+          }
+        ]
+      },
+      "integration": null,
+      "keywords": [
+        "dbtrail",
+        "change-history",
+        "mysql",
+        "mariadb",
+        "postgresql"
+      ],
+      "license": "Apache-2.0",
+      "maintainers": [
+        {
+          "github": "dbtrail",
+          "name": "DBTrail"
+        }
+      ],
+      "maturity": "alpha",
+      "name": "plugin-dbtrail",
+      "plugin": {
+        "contributes": {
+          "backend": true,
+          "cli": false,
+          "ui": true
+        },
+        "extensionPoints": [
+          "clusterDetailTab"
+        ]
+      },
+      "provider": null,
+      "publisher": "dbtrail",
+      "sourceRepo": "https://github.com/dbtrail/dbtrail",
+      "thirdParty": true,
+      "type": "plugin",
+      "verified": false
+    },
+    {
+      "access": "public",
+      "artifacts": {
+        "chart": {
+          "channels": {
+            "stable": {
               "head": "0.3.0",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-duckdb",
               "releases": [
@@ -3297,9 +3406,18 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.1.2",
+              "head": "0.2.0",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-inspector",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:09972c13f84948b67b0cde86f150056a773a5b543a7ab2782214d0c2e7847610",
+                  "version": "0.2.0"
+                },
+                {
+                  "digest": "sha256:f2f51a91af165e65c13394ebf1a6c9e0a168580bc4d8cd5cdd17c344863ce02b",
+                  "version": "0.1.3"
+                },
                 {
                   "digest": "sha256:37259a4b031312df667be6e06cc6c23a6d024492555a8f5fed9c2ecf8a10656d",
                   "version": "0.1.2"
@@ -3313,7 +3431,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.1.2"
+              "version": "0.2.0"
             }
           },
           "defaultChannel": "stable"
@@ -3374,9 +3492,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.4.0",
+              "head": "0.5.0",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-metrics",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:75220302c607557daaf1d5a690ee65bd579e1d0b05686e7765b699a2ef2303db",
+                  "version": "0.5.0"
+                },
                 {
                   "digest": "sha256:ab4bbcf1b375dcdaef126c2df897aa317cc647b078a5f93957e54dc70fc3b2df",
                   "version": "0.4.0"
@@ -3406,7 +3529,7 @@
                   "version": "0.1.0"
                 }
               ],
-              "version": "0.4.0"
+              "version": "0.5.0"
             }
           },
           "defaultChannel": "stable"
@@ -4248,9 +4371,9 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2027-01-01T23:33:10+03:00",
+    "generatedAt": "2027-01-01T23:34:47+03:00",
     "schemaVersion": "v1",
-    "totalExtensions": 37,
+    "totalExtensions": 38,
     "totalSolutions": 1
   },
   "solutions": [
