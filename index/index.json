@@ -3560,9 +3560,18 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.1.20",
+              "head": "0.2.0",
               "ref": "oci://ghcr.io/openeverest/charts/plugin-mongodb-explorer",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:67d55d7c4cef12c37d5a0625c066ad63a0803bc138dfa850888a4775d469803a",
+                  "version": "0.2.0"
+                },
+                {
+                  "digest": "sha256:538d63b784d0989e7db30439136a51c8b5091645f14ed5b750ee8b88ee26682a",
+                  "version": "0.1.21"
+                },
                 {
                   "digest": "sha256:1b18ba92c1a63acc6cf43cca0ab65a08223e9dce2c6379b08f1ea549438d08f6",
                   "version": "0.1.20"
@@ -3632,7 +3641,7 @@
                   "version": "0.1.3"
                 }
               ],
-              "version": "0.1.20"
+              "version": "0.2.0"
             }
           },
           "defaultChannel": "stable"
@@ -4239,7 +4248,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2027-01-01T23:32:38+03:00",
+    "generatedAt": "2027-01-01T23:33:10+03:00",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
