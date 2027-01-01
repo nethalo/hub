@@ -2719,9 +2719,14 @@
         "chart": {
           "channels": {
             "stable": {
-              "head": "0.2.1",
+              "head": "0.3.0",
               "ref": "oci://ghcr.io/solanicaio/charts/audit",
               "releases": [
+                {
+                  "contractVersion": "2.0.0-rc.1",
+                  "digest": "sha256:36a78e921358d9086ee01b77b353728817fa5b8f75c60f47d813e642f15566b6",
+                  "version": "0.3.0"
+                },
                 {
                   "digest": "sha256:faf04b19caaad353ebe089a3aff587eb17b38dd3c1b3534c614d0ebd4ebd75c7",
                   "version": "0.2.1"
@@ -2731,7 +2736,7 @@
                   "version": "0.2.0"
                 }
               ],
-              "version": "0.2.1"
+              "version": "0.3.0"
             }
           },
           "defaultChannel": "stable"
@@ -4234,7 +4239,7 @@
   "kind": "ExtensionIndex",
   "metadata": {
     "catalogId": "openeverest-official",
-    "generatedAt": "2027-01-01T23:28:12+03:00",
+    "generatedAt": "2027-01-01T23:32:38+03:00",
     "schemaVersion": "v1",
     "totalExtensions": 37,
     "totalSolutions": 1
